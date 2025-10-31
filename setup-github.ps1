@@ -12,6 +12,7 @@ Write-Host "Adding remote and pushing initial commit..." -ForegroundColor Green
 git add .
 git commit -m "Initial commit: Project setup with README and issue templates"
 git branch -M main
+git remote add origin https://github.com/bwgregory/event_agg.git
 git push -u origin main
 
 # Step 3: Create labels for better issue organization
